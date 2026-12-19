@@ -1,4 +1,4 @@
-# mdcalc
+# materialcalc
 
 A Material 3 You Calculator for Linux, built with Qt Quick.
 
@@ -10,7 +10,7 @@ A Material 3 You Calculator for Linux, built with Qt Quick.
 - Colors come from the [caelestia](https://github.com/caelestia-dots/shell) or [illogical-impulse](https://github.com/end-4/dots-hyprland) (quickshell) theme when it is installed. If both are present, the most recently updated one wins.
 - Works from the keyboard: Enter, Backspace, Esc, Ctrl+C / Ctrl+V.
 
-## Install
+## Install | Установка
 
 Requires Qt 6.7+ and CMake.
 
