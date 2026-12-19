@@ -1,6 +1,6 @@
 # mdcalc
 
-A Material 3 Expressive calculator for Linux, built with Qt Quick.
+A Material 3 You Calculator for Linux, built with Qt Quick.
 
 ![mdcalc](docs/screenshot.png)
 
@@ -15,8 +15,8 @@ A Material 3 Expressive calculator for Linux, built with Qt Quick.
 Requires Qt 6.7+ and CMake.
 
 ```sh
-git clone https://github.com/adav1337/mdcalc.git
-cd mdcalc
+git clone https://github.com/sralinxxx/materialcalc
+cd materialcalc
 ./install.sh
 ```
 
